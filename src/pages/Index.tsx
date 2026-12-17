@@ -4,11 +4,12 @@ import Services from "@/components/Services";
 import WhyChooseUs from "@/components/WhyChooseUs";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
+import HolidayBanner from "@/components/HolidayBanner";
 
 const Index = () => {
   return (
     <div className="min-h-screen">
-      <Navbar />
+      <Navbar banner={<HolidayBanner />} />
       <Hero />
       <Services />
       <WhyChooseUs />
