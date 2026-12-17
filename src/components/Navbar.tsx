@@ -1,7 +1,7 @@
 import { Menu, X } from "lucide-react";
 import { useState, type ReactNode } from "react";
 import { useNavigate, useLocation } from "react-router-dom";
-import logo from "@/assets/logo.png";
+import logoLight from "@/assets/logo-light.png";
 
 const scrollTo = (id: string) => {
   document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
@@ -36,7 +36,7 @@ const Navbar = ({ banner }: { banner?: ReactNode }) => {
         <nav className="bg-background/80 backdrop-blur-md border-b border-border">
           <div className="container mx-auto px-6 flex items-center justify-between h-16">
             <button className="flex items-center gap-2" onClick={goHome}>
-              <img src={logo} alt="Promechanik" className="h-8" />
+              <img src={logoLight} alt="Promechanik" className="h-8" />
             </button>
 
             <div className="hidden md:flex items-center gap-8 font-display text-sm tracking-widest">
